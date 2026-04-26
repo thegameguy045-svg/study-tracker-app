@@ -1,0 +1,16 @@
+{
+  "name": "Study Tracker",
+  "short_name": "Tracker",
+  "description": "A calm, focused study tracker with reminders.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#080b1d",
+  "theme_color": "#0f1541",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

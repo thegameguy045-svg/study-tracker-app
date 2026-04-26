@@ -1,0 +1,6 @@
+{
+  "appId": "com.studytracker.app",
+  "appName": "Study Tracker",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}

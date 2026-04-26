@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Study Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0f1541" />
+</head>
+<body>
+  <div class="background-layer"></div>
+  <div class="particle-layer"></div>
+
+  <main class="tracker-shell">
+    <div class="glass-panel">
+      <header class="tracker-header">
+        <h1>Study Tracker</h1>
+        <p>Focus on what matters, one session at a time.</p>
+      </header>
+
+      <section class="task-creator">
+        <form id="task-form" autocomplete="off">
+          <input id="task-input" type="text" placeholder="Add a new study task..." />
+          <input id="task-time" type="datetime-local" aria-label="Reminder time" />
+          <button type="submit">Add</button>
+        </form>
+        <p class="reminder-note">Optional: set a reminder time to receive a notification when it’s time to study.</p>
+        <button id="install-button" class="install-button hidden" type="button">Install Study Tracker</button>
+        <div id="status-banner" class="status-banner hidden"></div>
+      </section>
+
+      <section class="task-list-section">
+        <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
